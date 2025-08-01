@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "D82EA0F42D5692FD00493877"
-               BuildableName = "Landmarks.app"
-               BlueprintName = "Landmarks"
-               ReferencedContainer = "container:Landmarks.xcodeproj">
+               BuildableName = "Landmarks_JKEG.app"
+               BlueprintName = "Landmarks_JKEG"
+               ReferencedContainer = "container:Landmarks_JKEG.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -45,9 +45,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "D82EA0F42D5692FD00493877"
-            BuildableName = "Landmarks.app"
-            BlueprintName = "Landmarks"
-            ReferencedContainer = "container:Landmarks.xcodeproj">
+            BuildableName = "Landmarks_JKEG.app"
+            BlueprintName = "Landmarks_JKEG"
+            ReferencedContainer = "container:Landmarks_JKEG.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <LocationScenarioReference
@@ -66,9 +66,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "D82EA0F42D5692FD00493877"
-            BuildableName = "Landmarks.app"
-            BlueprintName = "Landmarks"
-            ReferencedContainer = "container:Landmarks.xcodeproj">
+            BuildableName = "Landmarks_JKEG.app"
+            BlueprintName = "Landmarks_JKEG"
+            ReferencedContainer = "container:Landmarks_JKEG.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>
